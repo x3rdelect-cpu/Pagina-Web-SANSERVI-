@@ -1145,6 +1145,14 @@ nav ul li a.activo::after {
   transition: var(--trans);
 }
 
+.servicio-img-desinfeccion {
+  object-position: center 18%;
+}
+
+.servicio-img-aviar {
+  object-position: center 60%;
+}
+
 .servicio-fila:hover .servicio-img-marco img {
   transform: scale(1.04);
 }
